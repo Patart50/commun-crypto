@@ -1,5 +1,9 @@
 # Notes de version
 
+## 1.3.1 — QR code Bitcoin lisible par tous les wallets
+
+- `support` : le QR code Bitcoin contient l'adresse seule au lieu de l'URI `bitcoin:…`, refusé par des wallets (constaté par Arnaud le 11 déc. 2026 : QR lu puis refusé). Comme le QR EVM (commun D-012). Test : le QR doit être égal à l'adresse.
+
 ## 1.3.0 — Euro ou dollar (USDC)
 
 - `currency` : devise d'un scénario, euro ou dollar USDC (commun D-011), repris de renfort-crypto (renfort D-019) : `formatter` (€ / $), `rateText`, `readAmount`, `convert`, `convertAmounts`, `eurUsdcRate` (EURUSDC), `priceUsdc` (XUSDC ; XUSDT ÷ USDCUSDT ; prix en euros × EURUSDC), `priceIn`. Seul changement : `convertAmounts` reçoit la liste des champs (`{ prices, amounts }`) au lieu de ceux de renfort, codés en dur.
